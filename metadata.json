@@ -1,0 +1,8 @@
+{
+  "name": "Rapido Captain Auto-Accept Assistant",
+  "description": "Smart Auto-Accept Assistant and Floating Controller for Rapido Captains with custom fare, pickup distance, and share ride filters, live order simulation, accessibility service detector, and complete Android source code.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
